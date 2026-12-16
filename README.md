@@ -1,4 +1,4 @@
-````markdown
+markdown
 # 🍽️ Restaurant Ordering System - Oracle Database Project
 
 ## 📌 Project Overview
@@ -107,7 +107,6 @@ Database_project/
 ├── Triggers.sql              # USER1: TRG_ORDERS_LOG trigger
 └── report_and_views.sql      # USER1: Report block and views
 ```
-````
 
 ---
 
